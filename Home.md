@@ -2,3 +2,5 @@ Welcome to the RGCources_Spring_2017-BookStore wiki!
 
 
 Ruby mine https://github.com/perfectionist/sample_project/wiki/Using-RubyMine-IDE-for-Ruby-on-Rails-Tutorial
+
+Haml by default https://github.com/indirect/haml-rails
