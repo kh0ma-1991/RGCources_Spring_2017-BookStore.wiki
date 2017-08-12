@@ -7,3 +7,5 @@ Ruby mine https://github.com/perfectionist/sample_project/wiki/Using-RubyMine-ID
 Haml by default https://github.com/indirect/haml-rails
 
 setting up rspec and capybara https://www.devmynd.com/blog/setting-up-rspec-and-capybara-in-rails-5-for-testing/
+
+responsive modern active admin https://github.com/formaweb/formadmin
